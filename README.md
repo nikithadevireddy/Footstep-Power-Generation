@@ -28,6 +28,14 @@ Experimental testing under varying loads and pressures demonstrates a proportion
 
 ---
 
+## 💻 Source Code
+
+The Arduino code for the project is available in the `code/` folder.
+
+- [footstep_power.ino](code/footstep_power.ino)
+
+---
+
 ## Working Principle
 
 The system operates on the principle of **piezoelectricity**:
