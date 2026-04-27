@@ -93,7 +93,7 @@ The system operates on the principle of **piezoelectricity**:
 
 ## Author
 
-**Nikitha**
+**Devi Reddy Nikitha**
 
 ---
 
