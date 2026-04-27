@@ -10,14 +10,6 @@ Experimental testing under varying loads and pressures demonstrates a proportion
 
 ---
 
-## Demo Video
-
-[Click here to watch the demo video](video/demo_video.mp4)
-
-> **Note:** If the video does not play directly on GitHub, you can download it or view it locally.
-
----
-
 ## Project Documents
 
 | Document | File |
