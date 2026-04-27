@@ -22,7 +22,7 @@ const int voltageSensorPin = A0;
 
 const int relay Pin = 7,
 
-void setup() [
+void setup() {
 
 Serial.begin(9600);
 
@@ -46,7 +46,7 @@ lcd.print("Footstep Energy").
 
 delay(2000);
 
-1
+}
 
 void loop 1
 
@@ -54,7 +54,7 @@ void loop 1
 
 int sensor Value = analogRead(voltage SensorPin):
 
-float voltage sensor Value (5.0/1023.07.
+float voltage sensor Value *(5.0/1023.07):
 
 Read temperature and humiday
 
@@ -65,7 +65,7 @@ float hum dht.readHumidity();
 
 float display Voltage:
 
-if (voltage <0.01) (
+if (voltage <0.01) {
 
 display Voltage = 0 ; // no step detected
 
@@ -79,7 +79,7 @@ if (display Voltage > 3 ) display Voltage = 3 ;
 
 if (display Voltage < 1 ,0) display Voltage = 1 ,
 
-1
+}
 
 // Print to Serial Monitor
 
@@ -99,7 +99,7 @@ Serial.print(" C|Humidity: ");
 
 Serial.print(hum),
 
-Serial.println("%).
+Serial.println("%").
 
 // Display on LCD
 
@@ -125,3 +125,4 @@ lcd.print(hum, 0);
 lcd.print("%");
 
 delay(2000);
+}
